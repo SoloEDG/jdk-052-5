@@ -1,0 +1,5 @@
+services:
+  desk:
+    build: .
+    ports:
+      - "127.0.0.1:${MOTION_DESK_PORT:-8052}:80"
